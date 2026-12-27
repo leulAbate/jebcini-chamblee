@@ -26,10 +26,12 @@
 {"@context":"https://schema.org","@type":"Restaurant","name":"Jëbcini Chamblee","alternateName":["Jebcini Chamblee","Jëbcini of Chamblee"],"url":"https://jebcini.com/chamblee","image":"https://leulabate.github.io/jebcini-chamblee/assets/og.jpg","telephone":"+1-404-709-2952","email":"info@jebcinichamblee.com","servesCuisine":"Moroccan","priceRange":"$30–40","acceptsReservations":"https://www.opentable.com/r/jeb-cini-reservations-atlanta?restref=1545199","hasMenu":"https://jebcini.com/chamblee/menu","address":{"@type":"PostalAddress","streetAddress":"4075 Buford Hwy NE","addressLocality":"Atlanta","addressRegion":"GA","postalCode":"30345","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Wednesday","Thursday"],"opens":"17:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"17:00","closes":"00:30"}]}
 </script>
 <style>
-:root{--ink:#0d1722;--blue:#14283d;--blue2:#1d3a55;--plaster:#e9b384;--plaster2:#f3cda6;--clay:#7c2f17;--cream:#fbe6cb;--amber:#ffb545;--teal:#0b5a5e;--red:#9d0f17;--d:"Rakkas",Georgia,serif;--g:max(5vw,20px)}
+@font-face{font-family:RakkasF;src:local("Georgia"),local("Noto Serif");size-adjust:88.8%;ascent-override:118%;descent-override:51%;line-gap-override:0%}
+@font-face{font-family:AlegreyaF;src:local("Arial"),local("Roboto");size-adjust:87.7%;ascent-override:102.7%;descent-override:34.2%;line-gap-override:0%}
+:root{--ink:#0d1722;--blue:#14283d;--blue2:#1d3a55;--plaster:#e9b384;--plaster2:#f3cda6;--clay:#7c2f17;--cream:#fbe6cb;--amber:#ffb545;--teal:#0b5a5e;--red:#9d0f17;--d:"Rakkas",RakkasF,Georgia,serif;--g:max(5vw,20px)}
 *{box-sizing:border-box;min-width:0;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
-body{background:var(--ink);color:var(--cream);font:500 1.125rem/1.5 "Alegreya Sans",Candara,sans-serif;overflow-x:clip}
+body{background:var(--ink);color:var(--cream);font:500 1.125rem/1.5 "Alegreya Sans",AlegreyaF,Candara,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:var(--d);font-weight:400;line-height:.98;text-wrap:balance}
 h2{font-size:clamp(2.6rem,6.4vw,5.4rem)}
 a{color:inherit}img,video,svg{display:block;max-width:100%}
@@ -81,7 +83,7 @@ h1{font-size:clamp(3.6rem,9.4vw,8.6rem);line-height:.88;color:var(--cream)}
 .menu .w{max-width:1240px;margin:auto;position:relative}
 .menu .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 40px;margin-bottom:34px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-.tabs button{font:700 1.08rem/1 "Alegreya Sans",sans-serif;color:var(--cream);background:var(--blue2);border:0;min-height:48px;padding:0 1.1em;border-radius:14px 14px 4px 4px;cursor:pointer;transition:background .2s}
+.tabs button{font:700 1.08rem/1 "Alegreya Sans",AlegreyaF,sans-serif;color:var(--cream);background:var(--blue2);border:0;min-height:48px;padding:0 1.1em;border-radius:14px 14px 4px 4px;cursor:pointer;transition:background .2s}
 .tabs button:hover{background:#2a5073}.tabs button[aria-selected=true]{background:var(--plaster2);color:#32130a}
 .dish{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,80px);list-style:none;padding:0}
 .dish li{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:18px 0;border-bottom:1px solid rgb(251 230 203/.2)}
@@ -193,8 +195,8 @@ s{text-decoration:none}
  <div class="film" data-p=".32">
   <picture><source srcset="assets/poster-tall.avif" type="image/avif" media="(max-aspect-ratio:3/4)"><source srcset="assets/poster-tall.jpg" media="(max-aspect-ratio:3/4)"><source srcset="assets/poster-wide.avif" type="image/avif"><img id="poster" src="assets/poster-wide.jpg" width="1920" height="1080" alt="A pierced brass lantern throws star-shaped light across blue arched banquettes and marble tables" fetchpriority="high"></picture>
   <video id="film" muted autoplay loop playsinline preload="metadata" poster="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" aria-hidden="true" tabindex="-1">
-   <source src="assets/lantern-tall.hevc.mp4" type='video/mp4; codecs="hvc1"' media="(max-aspect-ratio:3/4)"><source src="assets/lantern-tall.mp4" type="video/mp4" media="(max-aspect-ratio:3/4)">
-   <source src="assets/lantern-wide.hevc.mp4" type='video/mp4; codecs="hvc1"'><source src="assets/lantern-wide.mp4" type="video/mp4">
+   <source src="assets/lantern-tall.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L120.B0"' media="(max-aspect-ratio:3/4)"><source src="assets/lantern-tall.mp4" type="video/mp4" media="(max-aspect-ratio:3/4)">
+   <source src="assets/lantern-wide.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L120.B0"'><source src="assets/lantern-wide.mp4" type="video/mp4">
   </video>
  </div>
  <div class="in" data-p=".14">
@@ -204,7 +206,7 @@ s{text-decoration:none}
   <div class="cta"><a class="btn" href="https://www.opentable.com/r/jeb-cini-reservations-atlanta?restref=1545199&amp;lang=en-US" target="_blank" rel="noopener">Reserve a table</a><a class="btn line" href="#menu">See the menu</a></div>
  </div>
  <button class="pause" id="pause" aria-label="Pause background video"><svg class="st" viewBox="0 0 16 16"><path d="M2 1h4v14H2zM10 1h4v14h-4z"/></svg><svg class="go" viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z"/></svg></button>
- <div class="steps" aria-hidden="true"><svg viewBox="0 0 1296 140" preserveAspectRatio="none"><defs><pattern id="ed" width="324" height="140" patternUnits="userSpaceOnUse"><use href="#hb" x="162" fill="#e9b384"/></pattern></defs><rect width="1296" height="140" fill="url(#ed)"/></svg></div>
+ <div class="steps" aria-hidden="true"><svg viewBox="0 0 1296 140" preserveAspectRatio="none"><defs><pattern id="ed" width="324" height="140" patternUnits="userSpaceOnUse"><use href="#hb" x="162" fill="#e9b384"/></pattern></defs><rect y="1.5" width="1296" height="138.5" fill="url(#ed)"/></svg></div>
 </section>
 
 <section class="about" id="about">
